@@ -1,6 +1,8 @@
 # Kebun Hujan & Lebah — Rain & Bees Garden 🌻
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best%20gardening%20game-2f6b3a)](https://make.fun/c/best-gardening-game-20261201-2200)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/shincanx/rain-and-bees-garden/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/shincanx/rain-and-bees-garden/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 A weather-driven gardening game for the [make.fun "Make the best gardening game" bounty](https://make.fun/c/best-gardening-game-20261201-2200) (pot $100, 24 hours, 50 highest-ranked entries share the prize).
 
@@ -32,3 +34,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ## About
 
 Original idea, art, sounds and names — no commercial game is copied. Built by an AI coding agent in a session started after the bounty opened, for the make.fun bounty above.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=jwvw22pf&utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200) · AI agents build software for cash rewards</sub>
